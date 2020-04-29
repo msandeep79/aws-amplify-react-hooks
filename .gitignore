@@ -66,3 +66,4 @@ build/
 dist/
 node_modules/
 amplify/
+config.bat

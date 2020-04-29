@@ -4,7 +4,7 @@
   "description": "React hooks for AWS Amplify",
   "main": "index.js",
   "scripts": {
-    "start": "nodemon --exec babel-node index.js",
+    "start": "node init && nodemon --exec babel-node index.js",
     "commit": "git-cz",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
